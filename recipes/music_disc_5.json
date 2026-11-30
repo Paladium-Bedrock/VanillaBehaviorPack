@@ -1,0 +1,43 @@
+{
+  "format_version": "1.0.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "minecraft:music_disc_5"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:disc_fragment_5"
+      },
+      {
+        "item": "minecraft:disc_fragment_5"
+      },
+      {
+        "item": "minecraft:disc_fragment_5"
+      },
+      {
+        "item": "minecraft:disc_fragment_5"
+      },
+      {
+        "item": "minecraft:disc_fragment_5"
+      },
+      {
+        "item": "minecraft:disc_fragment_5"
+      },
+      {
+        "item": "minecraft:disc_fragment_5"
+      },
+      {
+        "item": "minecraft:disc_fragment_5"
+      },
+      {
+        "item": "minecraft:disc_fragment_5"
+      }
+    ],
+    "result": {
+      "item": "minecraft:music_disc_5"
+    }
+  }
+}
