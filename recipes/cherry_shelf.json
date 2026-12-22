@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "minecraft:cherry_shelf"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "###",
+      "   ",
+      "###"
+    ],
+    "key": {
+      "#": [
+        {
+          "item": "minecraft:stripped_cherry_log"
+        }
+      ]
+    },
+    "result": {
+      "item": "minecraft:cherry_shelf",
+      "count": 6
+    }
+  }
+}
