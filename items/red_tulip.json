@@ -11,10 +11,7 @@
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "minecraft:red_tulip",
-        "use_on": [
-          "minecraft:grass_block"
-        ]
+        "block": "minecraft:red_tulip"
       }
     }
   }

@@ -16,13 +16,7 @@
         "value": "item.reeds.name"
       },
       "minecraft:block_placer": {
-        "block": "minecraft:reeds",
-        "use_on": [
-          "minecraft:grass_block",
-          "minecraft:dirt",
-          "minecraft:sand",
-          "minecraft:reeds"
-        ]
+        "block": "minecraft:reeds"
       }
     }
   }
