@@ -11,10 +11,7 @@
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "minecraft:azure_bluet",
-        "use_on": [
-          "minecraft:grass_block"
-        ]
+        "block": "minecraft:azure_bluet"
       }
     }
   }
